@@ -18,4 +18,8 @@ My first GitHub repository for learning and practice.
 - [x] 创建第一个仓库
 - [x] 发表第一个 Issue
 - [x] 修改 README 并完成一次 Commit
-- [ ] 创建第一个分支和 Pull Request
+- [x] 创建第一个分支和 Pull Request
+
+## 分支练习
+
+这一段是在 `practice/first-pr` 分支上修改的，再通过 Pull Request 合并回 `main`。这样修改时不会直接影响主线，合并前还能先检查改动。
